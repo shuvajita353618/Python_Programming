@@ -1,0 +1,7 @@
+class Student:
+    def display(self):
+        print("Name: Shuvajita Das")
+        print("Department: CST")
+
+obj = Student()
+obj.display()
