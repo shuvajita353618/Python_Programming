@@ -1,6 +1,6 @@
 class Student:
     def display(self):
-        print("Name: Shuvajita Das")
+        print("Name: Shuvajita")
         print("Department: CST")
 
 obj = Student()
