@@ -12,12 +12,12 @@ CREATE TABLE IF NOT EXISTS student (
 
 cur.execute(
     "INSERT OR IGNORE INTO student VALUES (?, ?)",
-    (1, "Shuvajita Das")
+    (1, "Shuvajita")
 )
 
 cur.execute(
     "UPDATE student SET name = ? WHERE id = ?",
-    ("Shuvajita Das", 1)
+    ("Shuvajita", 1)
 )
 
 con.commit()
