@@ -12,7 +12,7 @@ CREATE TABLE IF NOT EXISTS student (
 
 cur.execute(
     "INSERT INTO student VALUES (?, ?)",
-    (1, "Shuvajita Das")
+    (1, "Shuvajita")
 )
 
 con.commit()
