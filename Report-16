@@ -2,7 +2,7 @@ import qrcode
 import barcode
 from barcode.writer import ImageWriter
 
-qr = qrcode.make("Joy Sen")
+qr = qrcode.make("Shuvajita")
 qr.save("shuvajita_qr.png")
 
 code = barcode.get(
